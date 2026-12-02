@@ -1,5 +1,10 @@
 # Changelog
 
+## [12.1.7-01]
+
+### Patch 12.1.7 Compatibility
+- **TOC Update**: Updated interface version to `120107` for World of Warcraft Patch 12.1.7.
+
 ## [12.1.5-01]
 
 ### Patch 12.1.5 Support & The Unbinding of Kith'ix
