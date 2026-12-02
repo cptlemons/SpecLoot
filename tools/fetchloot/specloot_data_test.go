@@ -253,8 +253,8 @@ func TestKithixRaidAndMetadata(t *testing.T) {
 		}
 	}
 	tocContent := string(tocBytes)
-	if !strings.Contains(tocContent, "## Interface: 120105") {
-		t.Errorf("SpecLoot.toc missing Interface: 120105")
+	if !strings.Contains(tocContent, "## Interface: 120107") {
+		t.Errorf("SpecLoot.toc missing Interface: 120107")
 	}
 
 	// 4. Check Scraper.lua
